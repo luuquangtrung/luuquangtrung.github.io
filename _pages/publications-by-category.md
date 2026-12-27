@@ -17,9 +17,6 @@ Profiles:
 
 ### Submitted, in review
 
-1. Chanh Kieu, Thanh T.N. Nguyen, Duc-Trong Le, Duc Gia-Anh Hoang, Quang-Lap Luu, Binh T. Dang, Truong X. Ngo, **Quang-Trung Luu**, Tien D. Du, Khiem V. Mai, 
-	"[Reconstructing Historical Tropical Cyclogenesis Climatology Using Deep Learning](https://ieeexplore.ieee.org/)," 
-	*submitted to Journal of Climate*, 2026 (minor revision).
 
 1. Quang Huy Duong, Nguyen Phuc Tran, Phan Vu Hong Hai, **Quang-Trung Luu**, and Trinh Van Chien, 
 	"[Make-Before-Break SFC Reoptimization: Objective Selection Under Compute and Transport Constraints](https://ieeexplore.ieee.org/)," 
@@ -33,21 +30,13 @@ Profiles:
 	"[Quantum-Enhanced Federated Learning for Future Communication Networks: A Network-Centric Survey of Architectures, Quantum Placement and Security](https://ieeexplore.ieee.org/)," 
 	*submitted to IEEE Internet of Things Journal*, 2026.
 
-
 1. Minh-Tuong Nguyen, **Quang-Trung Luu**, Dinh Thai Hoang, Diep N. Nguyen, and Van-Dinh Nguyen, 
 	"[Best-Effort Deadline Attainment for Task Offloading in Serverless Edge Computing](https://ieeexplore.ieee.org/)," 
 	*submitted to IEEE Internet of Things Journal*, 2026.
 
-
 1. Tuan-Vu Truong, **Quang-Trung Luu**, Diep N. Nguyen, Dinh Thai Hoang, Phi-Son Vo, and Van-Dinh Nguyen,
-	"[Multi-Agent Learning for Joint Radio and Computing Orchestration in Open RAN Slicing](https://ieeexplore.ieee.org/)," 
-	*submitted to IEEE Transactions on Network and Service Management*, 2026.
-
-
-1. Tuan-Vu Truong, **Quang-Trung Luu**, Van-Dinh Nguyen, Dinh Thai Hoang, and Diep N. Nguyen, 
-	"[A Multi-Agent and Attention-Based DRL Approach for Joint Radio and Computing Resource Orchestration in Open RAN Slicing](https://ieeexplore.ieee.org/)," 
-	*submitted to IEEE Transactions on Machine Learning in Communications and Networking*, 2026.
-
+	"[SLM-Informed Radio Unit Activation Control and Resource Orchestration for Open RAN Slicing](https://ieeexplore.ieee.org/)," 
+	*submitted to IEEE Transactions on Networking*, 2026.
 
 1. Tuan-Vu Truong, **Quang-Trung Luu**, Diep N. Nguyen, Dinh Thai Hoang, and Van-Dinh Nguyen, 
 	"[Context-Aware Multi-timescale AI-Native Slice Orchestration for Open and Intelligent 6G RAN](https://ieeexplore.ieee.org/)," 
@@ -55,7 +44,7 @@ Profiles:
 
 1. Kim-Hoan Do, **Quang-Trung Luu**, Ngoc Hung Nguyen, Tai-Hung Nguyen, Huu-Thanh Nguyen, and Van-Dinh Nguyen, 
 	"[Joint Network Slicing and Resource Orchestration in Open RAN via Proximal Policy Optimization](https://ieeexplore.ieee.org/)," 
-	*submitted to IEEE Open Journal of the Communications Society*, 2026.
+	*submitted to IEEE Open Journal of the Communications Society*, 2026 (minor revision).
 
 1. Tien Khanh Luong, Ngoc Cuong Ho, Dai Duong Nguyen, **Quang-Trung Luu**, Quoc Cuong Nguyen, Hoa Le-Minh, Minh Thuy Le, and Kien Nguyen,
    "[An End-to-End IoT System for Continuous Methane Monitoring in Rice Paddies: Design and Field Validation](https://ieeexplore.ieee.org/),"
@@ -63,6 +52,16 @@ Profiles:
 
 
 ### Journal papers
+
+1. Tuan-Vu Truong, **Quang-Trung Luu**, Van-Dinh Nguyen, Dinh Thai Hoang, and Diep N. Nguyen, 
+	"[A Multi-Agent and Attention-Based DRL Approach for Joint Radio and Computing Resource Orchestration in Open RAN Slicing](https://ieeexplore.ieee.org/)," 
+	*IEEE Transactions on Network and Service Management*, 2026.
+	(**Scopus Q1, IF 5.3**)
+
+1. Chanh Kieu, Thanh T.N. Nguyen, Duc-Trong Le, Duc Gia-Anh Hoang, Quang-Lap Luu, Binh T. Dang, Truong X. Ngo, **Quang-Trung Luu**, Tien D. Du, Khiem V. Mai, 
+	"[Reconstructing Historical Tropical Cyclogenesis Climatology Using Deep Learning](https://ieeexplore.ieee.org/)," 
+	*Journal of Climate*, Dec. 2026, e260294.
+	(**Scopus Q1, IF 4.3**)
 
 1. Le-Hung Hoang, **Quang-Trung Luu**, Dinh Thai Hoang, Diep N. Nguyen, and Van-Dinh Nguyen,
    "[Securing SIM-Assisted Wireless Networks via Quantum Reinforcement Learning](https://ieeexplore.ieee.org/),"
