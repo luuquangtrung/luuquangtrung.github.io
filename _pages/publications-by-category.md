@@ -54,7 +54,7 @@ Profiles:
 ### Journal papers
 
 1. Minh-Tuong Nguyen, **Quang-Trung Luu**, Dinh Thai Hoang, Diep N. Nguyen, and Van-Dinh Nguyen,
-   "[Best-Effort Deadline Attainment for Task Offloading in Serverless Edge Computing](https://ieeexplore.ieee.org/document/11396962),"
+   "[Best-Effort Deadline Attainment for Task Offloading in Serverless Edge Computing](https://ieeexplore.ieee.org/),"
    *IEEE Internet of Things Journal*, 2026,
    doi: 10.1109/JIOT.2026.3665108.
    (**Scopus Q1, IF 8.2**).
