@@ -53,9 +53,15 @@ Profiles:
 
 ### Journal papers
 
+1. Minh-Tuong Nguyen, **Quang-Trung Luu**, Dinh Thai Hoang, Diep N. Nguyen, and Van-Dinh Nguyen,
+   "[Best-Effort Deadline Attainment for Task Offloading in Serverless Edge Computing](https://ieeexplore.ieee.org/document/11396962),"
+   *IEEE Internet of Things Journal*, 2026,
+   doi: 10.1109/JIOT.2026.3665108.
+   (**Scopus Q1, IF 8.2**).
+   
 1. Tuan-Vu Truong, **Quang-Trung Luu**, Van-Dinh Nguyen, Dinh Thai Hoang, and Diep N. Nguyen, 
 	"[A Multi-Agent and Attention-Based DRL Approach for Joint Radio and Computing Resource Orchestration in Open RAN Slicing](https://ieeexplore.ieee.org/)," 
-	*IEEE Transactions on Network and Service Management*, 2026.
+	*IEEE Transactions on Network and Service Management*, 2026, doi: 10.1109/TNSM.2026.3770655.
 	(**Scopus Q1, IF 5.3**)
 
 1. Chanh Kieu, Thanh T.N. Nguyen, Duc-Trong Le, Duc Gia-Anh Hoang, Quang-Lap Luu, Binh T. Dang, Truong X. Ngo, **Quang-Trung Luu**, Tien D. Du, Khiem V. Mai, 
