@@ -46,10 +46,7 @@ Profiles:
 	"[Joint Network Slicing and Resource Orchestration in Open RAN via Proximal Policy Optimization](https://ieeexplore.ieee.org/)," 
 	*submitted to IEEE Open Journal of the Communications Society*, 2026 (minor revision).
 
-1. Tien Khanh Luong, Ngoc Cuong Ho, Dai Duong Nguyen, **Quang-Trung Luu**, Quoc Cuong Nguyen, Hoa Le-Minh, Minh Thuy Le, and Kien Nguyen,
-   "[An End-to-End IoT System for Continuous Methane Monitoring in Rice Paddies: Design and Field Validation](https://ieeexplore.ieee.org/),"
-   *submitted to Smart Agricultural Technology*, 2026 (major revision). 
-
+ 
 
 ### Journal papers
 
@@ -58,6 +55,10 @@ Profiles:
    *IEEE Internet of Things Journal*, 2026,
    doi: 10.1109/JIOT.2026.3665108.
    (**Scopus Q1, IF 8.2**).
+   
+1. Tien Khanh Luong, Ngoc Cuong Ho, Dai Duong Nguyen, **Quang-Trung Luu**, Quoc Cuong Nguyen, Hoa Le-Minh, Minh Thuy Le, and Kien Nguyen,
+   "[An End-to-End IoT System for Continuous Methane Monitoring in Rice Paddies: Design and Field Validation](https://ieeexplore.ieee.org/),"
+   in *Smart Agricultural Technology*, 2026. 
    
 1. Tuan-Vu Truong, **Quang-Trung Luu**, Van-Dinh Nguyen, Dinh Thai Hoang, and Diep N. Nguyen, 
 	"[A Multi-Agent and Attention-Based DRL Approach for Joint Radio and Computing Resource Orchestration in Open RAN Slicing](https://ieeexplore.ieee.org/)," 
