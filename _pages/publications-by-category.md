@@ -30,10 +30,6 @@ Profiles:
 	"[Quantum-Enhanced Federated Learning for Future Communication Networks: A Network-Centric Survey of Architectures, Quantum Placement and Security](https://ieeexplore.ieee.org/)," 
 	*submitted to IEEE Internet of Things Journal*, 2026.
 
-1. Minh-Tuong Nguyen, **Quang-Trung Luu**, Dinh Thai Hoang, Diep N. Nguyen, and Van-Dinh Nguyen, 
-	"[Best-Effort Deadline Attainment for Task Offloading in Serverless Edge Computing](https://ieeexplore.ieee.org/)," 
-	*submitted to IEEE Internet of Things Journal*, 2026.
-
 1. Tuan-Vu Truong, **Quang-Trung Luu**, Diep N. Nguyen, Dinh Thai Hoang, Phi-Son Vo, and Van-Dinh Nguyen,
 	"[SLM-Informed Radio Unit Activation Control and Resource Orchestration for Open RAN Slicing](https://ieeexplore.ieee.org/)," 
 	*submitted to IEEE Transactions on Networking*, 2026.
